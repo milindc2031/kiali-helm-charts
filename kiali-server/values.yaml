@@ -117,6 +117,7 @@ deployment:
   node_selector: {}
   pod_annotations:
     proxy.istio.io/config: '{ "holdApplicationUntilProxyStarts": true }'
+  pod_disruption_budget:
   pod_labels: {}
   priority_class_name: ""
   probes:
